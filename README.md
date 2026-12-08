@@ -5,18 +5,18 @@ Full-stack engineer based in Ho Chi Minh City, working across TypeScript, Node.j
 #### Open-source contributions
 
 <!-- oss:start -->
-30 merged pull requests across 12 projects, 14 in review.
+30 merged pull requests across 12 projects, 15 in review.
 
 | Project | Description | Language | Stars | Pull requests |
 |---|---|---|--:|--:|
 | [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) | Zero-cloud local memory for 53 coding agents | Go | 1.8k | [19](https://github.com/vshulcz/deja-vu/pulls?q=is%3Apr+author%3Abeiryu) |
 | [containers/kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) | Model Context Protocol (MCP) server for Kubernetes and OpenShift | Go | 2.3k | [3](https://github.com/containers/kubernetes-mcp-server/pulls?q=is%3Apr+author%3Abeiryu) |
 | [google/adk-go](https://github.com/google/adk-go) | An open-source, code-first Go toolkit for building, evaluating, and… | Go | 9.1k | [8](https://github.com/google/adk-go/pulls?q=is%3Apr+author%3Abeiryu) |
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba's scale | Go | 58.5k | [3](https://github.com/alibaba/open-code-review/pulls?q=is%3Apr+author%3Abeiryu) |
-| [modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk) | The official Go SDK for Model Context Protocol servers and clients | Go | 5.4k | [2](https://github.com/modelcontextprotocol/go-sdk/pulls?q=is%3Apr+author%3Abeiryu) |
-| [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) | AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI… | TypeScript | 6.4k | [3](https://github.com/awslabs/aidlc-workflows/pulls?q=is%3Apr+author%3Abeiryu) |
-| [chainloop-dev/chainloop](https://github.com/chainloop-dev/chainloop) | Agentic SDLC infrastructure | Go | 623 | [1](https://github.com/chainloop-dev/chainloop/pulls?q=is%3Apr+author%3Abeiryu) |
-| [theagentrouter/agent-router](https://github.com/theagentrouter/agent-router) | Manages Unified Access to Generative AI Services built on Envoy… | Go | 2.5k | [1](https://github.com/theagentrouter/agent-router/pulls?q=is%3Apr+author%3Abeiryu) |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba's scale | Go | 58.8k | [3](https://github.com/alibaba/open-code-review/pulls?q=is%3Apr+author%3Abeiryu) |
+| [modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk) | The official Go SDK for Model Context Protocol servers and clients | Go | 5.5k | [2](https://github.com/modelcontextprotocol/go-sdk/pulls?q=is%3Apr+author%3Abeiryu) |
+| [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) | AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI… | TypeScript | 6.5k | [3](https://github.com/awslabs/aidlc-workflows/pulls?q=is%3Apr+author%3Abeiryu) |
+| [chainloop-dev/chainloop](https://github.com/chainloop-dev/chainloop) | Agentic SDLC infrastructure | Go | 622 | [1](https://github.com/chainloop-dev/chainloop/pulls?q=is%3Apr+author%3Abeiryu) |
+| [theagentrouter/agent-router](https://github.com/theagentrouter/agent-router) | Manages Unified Access to Generative AI Services built on Envoy… | Go | 2.5k | [2](https://github.com/theagentrouter/agent-router/pulls?q=is%3Apr+author%3Abeiryu) |
 | [versity/versitygw](https://github.com/versity/versitygw) | A simple to deploy but feature rich S3 object storage server for your… | Go | 3.2k | [1](https://github.com/versity/versitygw/pulls?q=is%3Apr+author%3Abeiryu) |
 | [strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk) | Build an agent harness and control it end-to-end | TypeScript | 9.4k | [1](https://github.com/strands-agents/harness-sdk/pulls?q=is%3Apr+author%3Abeiryu) |
 
