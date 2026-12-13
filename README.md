@@ -5,11 +5,11 @@ Full-stack engineer based in Ho Chi Minh City, working across TypeScript, Node.j
 #### Open-source contributions
 
 <!-- oss:start -->
-33 merged pull requests across 12 projects, 15 in review.
+39 merged pull requests across 12 projects, 14 in review.
 
 | Project | Description | Language | Stars | Pull requests |
 |---|---|---|--:|--:|
-| [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) | Zero-cloud local memory for 53 coding agents | Go | 1.8k | [21](https://github.com/vshulcz/deja-vu/pulls?q=is%3Apr+author%3Abeiryu) |
+| [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) | Zero-cloud local memory for 53 coding agents | Go | 1.8k | [26](https://github.com/vshulcz/deja-vu/pulls?q=is%3Apr+author%3Abeiryu) |
 | [google/adk-go](https://github.com/google/adk-go) | An open-source, code-first Go toolkit for building, evaluating, and… | Go | 9.1k | [7](https://github.com/google/adk-go/pulls?q=is%3Apr+author%3Abeiryu) |
 | [containers/kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) | Model Context Protocol (MCP) server for Kubernetes and OpenShift | Go | 2.3k | [3](https://github.com/containers/kubernetes-mcp-server/pulls?q=is%3Apr+author%3Abeiryu) |
 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba's scale | Go | 59.3k | [4](https://github.com/alibaba/open-code-review/pulls?q=is%3Apr+author%3Abeiryu) |
