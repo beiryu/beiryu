@@ -19,8 +19,9 @@ Full-stack engineer based in Ho Chi Minh City, working across TypeScript, Node.j
 | [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) | AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI… | TypeScript | 6.6k | [3](https://github.com/awslabs/aidlc-workflows/pulls?q=is%3Apr+author%3Abeiryu) |
 | [chainloop-dev/chainloop](https://github.com/chainloop-dev/chainloop) | Agentic SDLC infrastructure | Go | 623 | [1](https://github.com/chainloop-dev/chainloop/pulls?q=is%3Apr+author%3Abeiryu) |
 | [theagentrouter/agent-router](https://github.com/theagentrouter/agent-router) | Manages Unified Access to Generative AI Services built on Envoy… | Go | 2.5k | [2](https://github.com/theagentrouter/agent-router/pulls?q=is%3Apr+author%3Abeiryu) |
-
-And 3 more projects.
+| [versity/versitygw](https://github.com/versity/versitygw) | A simple to deploy but feature rich S3 object storage server for your… | Go | 3.2k | [1](https://github.com/versity/versitygw/pulls?q=is%3Apr+author%3Abeiryu) |
+| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | A collection of MCP servers | – | 99.2k | [1](https://github.com/punkpeye/awesome-mcp-servers/pulls?q=is%3Apr+author%3Abeiryu) |
+| [kgateway-dev/kgateway](https://github.com/kgateway-dev/kgateway) | The Cloud-Native API Gateway and AI Gateway | Go | 5.8k | [1](https://github.com/kgateway-dev/kgateway/pulls?q=is%3Apr+author%3Abeiryu) |
 <!-- oss:end -->
 
 [All pull requests](https://github.com/pulls?q=is%3Apr+author%3Abeiryu+-user%3Abeiryu)

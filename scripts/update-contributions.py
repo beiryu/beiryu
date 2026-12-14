@@ -13,7 +13,6 @@ from collections import defaultdict
 
 AUTHOR = "beiryu"
 SINCE = "2024-01-01"  # older PRs were team projects at university
-MAX_ROWS = 10
 
 
 def gh(*args: str):
@@ -52,7 +51,7 @@ def short(desc: str | None, limit: int = 70) -> str:
 
 
 rows = ["| Project | Description | Language | Stars | Pull requests |", "|---|---|---|--:|--:|"]
-for repo, r in ranked[:MAX_ROWS]:
+for repo, r in ranked:
     info = gh("api", f"repos/{repo}", "--jq", "{desc: .description, lang: .language, stars: .stargazers_count}")
     link = f"https://github.com/{repo}/pulls?q=is%3Apr+author%3A{AUTHOR}"
     rows.append(f"| [{repo}](https://github.com/{repo}) | {short(info['desc'])} | {info['lang'] or '–'} "
@@ -62,8 +61,7 @@ merged_total = sum(r["merged"] for r in projects.values())
 open_total = sum(r["open"] for r in projects.values())
 summary = (f"{merged_total} merged pull requests across {len(projects)} projects"
            f"{f', {open_total} in review' if open_total else ''}.")
-more = len(projects) - MAX_ROWS
-block = "\n".join([summary, "", *rows] + ([f"\nAnd {more} more projects."] if more > 0 else []))
+block = "\n".join([summary, "", *rows])
 
 readme = open("README.md", encoding="utf-8").read()
 new = re.sub(r"(<!-- oss:start -->\n).*?(\n<!-- oss:end -->)", lambda m: m.group(1) + block + m.group(2), readme, flags=re.S)
