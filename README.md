@@ -5,7 +5,7 @@ Full-stack engineer based in Ho Chi Minh City, working across TypeScript, Node.j
 #### Open-source contributions
 
 <!-- oss:start -->
-75 merged pull requests across 17 projects, 17 in review.
+75 merged pull requests across 17 projects, 16 in review.
 
 | Project | Description | Language | Stars | Pull requests |
 |---|---|---|--:|--:|
@@ -20,7 +20,7 @@ Full-stack engineer based in Ho Chi Minh City, working across TypeScript, Node.j
 | [versity/versitygw](https://github.com/versity/versitygw) | A simple to deploy but feature rich S3 object storage server for your… | Go | 3.3k | [3](https://github.com/versity/versitygw/pulls?q=is%3Apr+author%3Abeiryu) |
 | [strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk) | Build an agent harness and control it end-to-end | TypeScript | 9.6k | [2](https://github.com/strands-agents/harness-sdk/pulls?q=is%3Apr+author%3Abeiryu) |
 | [chainloop-dev/chainloop](https://github.com/chainloop-dev/chainloop) | Agentic SDLC infrastructure | Go | 636 | [1](https://github.com/chainloop-dev/chainloop/pulls?q=is%3Apr+author%3Abeiryu) |
-| [kgateway-dev/kgateway](https://github.com/kgateway-dev/kgateway) | The Cloud-Native API Gateway and AI Gateway | Go | 5.8k | [4](https://github.com/kgateway-dev/kgateway/pulls?q=is%3Apr+author%3Abeiryu) |
+| [kgateway-dev/kgateway](https://github.com/kgateway-dev/kgateway) | The Cloud-Native API Gateway and AI Gateway | Go | 5.8k | [3](https://github.com/kgateway-dev/kgateway/pulls?q=is%3Apr+author%3Abeiryu) |
 | [nextlevelbuilder/goclaw](https://github.com/nextlevelbuilder/goclaw) | GoClaw - GoClaw is OpenClaw rebuilt in Go — with multi-tenant… | Go | 3.8k | [2](https://github.com/nextlevelbuilder/goclaw/pulls?q=is%3Apr+author%3Abeiryu) |
 | [BuilderIO/agent-native](https://github.com/BuilderIO/agent-native) | Apps that adapt to every person | TypeScript | 7.9k | [1](https://github.com/BuilderIO/agent-native/pulls?q=is%3Apr+author%3Abeiryu) |
 | [mostlygeek/llama-swap](https://github.com/mostlygeek/llama-swap) | Reliable model swapping for any local AI server | Go | 6.7k | [1](https://github.com/mostlygeek/llama-swap/pulls?q=is%3Apr+author%3Abeiryu) |
